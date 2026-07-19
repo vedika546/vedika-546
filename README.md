@@ -1,6 +1,6 @@
 ### Namaste 👋, I'm Vedika Gupta!
 
-I'm an aspiring AI and Cybersecurity professional with a passion for building secure and data-driven solutions. As a B.Tech student specializing in AI, I have hands-on experience in malware analysis, threat hunting, and data analysis. I'm skilled in Python and proficient with security tools like Palo Alto NGFW and Cortex XDR.
+I'm an aspiring AI and Cybersecurity professional with a passion for building secure and data-driven solutions. As a B.Tech graduate specializing in AI, I have hands-on experience in malware analysis, threat hunting, and data analysis. I'm skilled in Python and proficient with security tools like Palo Alto NGFW and Cortex XDR.
 
 ---
 
