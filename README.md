@@ -15,18 +15,16 @@ I'm an aspiring AI and Cybersecurity professional with a passion for building se
 ---
 
 ### 🚀 Featured Projects
-
-| Project | Description | Key Technologies |
-|:--- |:--- |:--- |
-| [**ChaloTution Website**](https://chalotuition.com/) | A responsive tuition website with a secure SQL backend that improved data management and streamlined user flow. | HTML, CSS, JavaScript, MySQL |
-| [**Crypto Trading Bot**](https://github.com/vedika546/Crypto-Trading-Bot) | Designed and built a crypto trading bot UI with simulated trading logic to create a realistic testing environment. | HTML, CSS, TypeScript |
-| [**Ola - Ride Cancellation Analysis**](https://github.com/vedika546/projects) | Analyzed ride cancellation patterns using Python to provide data-driven insights and highlight key business metrics. | Python (Pandas, Matplotlib) |
+| Project                                                | Description                                                                                                                                                                                                         | Key Technologies                                      |
+| :----------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :---------------------------------------------------- |
+| Crypto Trading Bot                                 | Designed and developed a cryptocurrency trading bot with simulated trading logic, historical market analysis, and technical indicators to evaluate trading strategies.                                              | Python, Pandas, Matplotlib, yfinance                  |
+| Ola - Ride Cancellation Analysis                  | Analyzed ride cancellation patterns using Python to identify trends, visualize key business metrics, and provide actionable insights through data analysis.                                                         | Python, Pandas, Matplotlib                            |
+| Cyber Threat Detection and Mitigation Lab          | Designed an enterprise-style cybersecurity lab to simulate cyber attacks, analyze network traffic, investigate security events, and document incident response workflows using industry-standard security concepts. | Palo Alto NGFW, Cortex XSOAR, Prisma Cloud, Wireshark |
+| Cloud Threat Monitoring and Policy Enforcement Lab | Built a cloud security monitoring lab to simulate threat detection, investigate cloud security alerts, enforce security policies, and study cloud posture management using enterprise security platforms.           | Prisma Cloud, Palo Alto NGFW, Panorama, MITRE ATT&CK  |
 
 ---
 
 ### 📫 Connect with me
 
-| | |
-|:--- |:--- |
-| [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vedika-gupta) | [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedika546) |
+
 | [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedikag546@gmail.com) | |
